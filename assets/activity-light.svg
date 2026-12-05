@@ -25,72 +25,72 @@
 <text x="468" y="102" fill="#9a4800" font-size="14" text-anchor="start">By time of day</text>
 <text x="28" y="133" fill="#24292f" font-size="12" text-anchor="start">Mon</text>
 <rect x="75" y="125" width="196" height="7" rx="3.5" fill="#d0d7de"/>
-<rect x="75" y="125" width="130.54" height="7" rx="3.5" fill="#0969da"/>
-<text x="413" y="133" fill="#57606a" font-size="11" text-anchor="end">205 · 20.0%</text>
+<rect x="75" y="125" width="130.03" height="7" rx="3.5" fill="#0969da"/>
+<text x="413" y="133" fill="#57606a" font-size="11" text-anchor="end">205 · 19.9%</text>
 <text x="28" y="160" fill="#24292f" font-size="12" text-anchor="start">Tue</text>
 <rect x="75" y="152" width="196" height="7" rx="3.5" fill="#d0d7de"/>
-<rect x="75" y="152" width="134.36" height="7" rx="3.5" fill="#0969da"/>
-<text x="413" y="160" fill="#57606a" font-size="11" text-anchor="end">211 · 20.6%</text>
+<rect x="75" y="152" width="133.84" height="7" rx="3.5" fill="#0969da"/>
+<text x="413" y="160" fill="#57606a" font-size="11" text-anchor="end">211 · 20.5%</text>
 <text x="28" y="187" fill="#24292f" font-size="12" text-anchor="start">Wed</text>
 <rect x="75" y="179" width="196" height="7" rx="3.5" fill="#d0d7de"/>
-<rect x="75" y="179" width="143.27" height="7" rx="3.5" fill="#0969da"/>
-<text x="413" y="187" fill="#57606a" font-size="11" text-anchor="end">225 · 21.9%</text>
+<rect x="75" y="179" width="142.72" height="7" rx="3.5" fill="#0969da"/>
+<text x="413" y="187" fill="#57606a" font-size="11" text-anchor="end">225 · 21.8%</text>
 <text x="28" y="214" fill="#24292f" font-size="12" text-anchor="start">Thu</text>
 <rect x="75" y="206" width="196" height="7" rx="3.5" fill="#d0d7de"/>
-<rect x="75" y="206" width="149.64" height="7" rx="3.5" fill="#0969da"/>
-<text x="413" y="214" fill="#57606a" font-size="11" text-anchor="end">235 · 22.9%</text>
+<rect x="75" y="206" width="148.43" height="7" rx="3.5" fill="#0969da"/>
+<text x="413" y="214" fill="#57606a" font-size="11" text-anchor="end">234 · 22.7%</text>
 <text x="28" y="241" fill="#24292f" font-size="12" text-anchor="start">Fri</text>
 <rect x="75" y="233" width="196" height="7" rx="3.5" fill="#d0d7de"/>
-<rect x="75" y="233" width="92.33" height="7" rx="3.5" fill="#0969da"/>
-<text x="413" y="241" fill="#57606a" font-size="11" text-anchor="end">145 · 14.1%</text>
+<rect x="75" y="233" width="95.15" height="7" rx="3.5" fill="#0969da"/>
+<text x="413" y="241" fill="#57606a" font-size="11" text-anchor="end">150 · 14.6%</text>
 <text x="28" y="268" fill="#24292f" font-size="12" text-anchor="start">Sat</text>
 <rect x="75" y="260" width="196" height="7" rx="3.5" fill="#d0d7de"/>
-<rect x="75" y="260" width="2.55" height="7" rx="3.5" fill="#0969da"/>
+<rect x="75" y="260" width="2.54" height="7" rx="3.5" fill="#0969da"/>
 <text x="413" y="268" fill="#57606a" font-size="11" text-anchor="end">4 · 0.4%</text>
 <text x="28" y="295" fill="#24292f" font-size="12" text-anchor="start">Sun</text>
 <rect x="75" y="287" width="196" height="7" rx="3.5" fill="#d0d7de"/>
-<rect x="75" y="287" width="0.64" height="7" rx="3.5" fill="#0969da"/>
+<rect x="75" y="287" width="0.63" height="7" rx="3.5" fill="#0969da"/>
 <text x="413" y="295" fill="#57606a" font-size="11" text-anchor="end">1 · 0.1%</text>
 <text x="468" y="133" fill="#24292f" font-size="11" text-anchor="start">Morning 06–12</text>
-<text x="840" y="133" fill="#57606a" font-size="11" text-anchor="end">291 · 28.4%</text>
+<text x="840" y="133" fill="#57606a" font-size="11" text-anchor="end">295 · 28.6%</text>
 <rect x="468" y="142" width="372" height="7" rx="3.5" fill="#d0d7de"/>
-<rect x="468" y="142" width="105.51" height="7" rx="3.5" fill="#1a7f37"/>
+<rect x="468" y="142" width="106.54" height="7" rx="3.5" fill="#1a7f37"/>
 <text x="468" y="179" fill="#24292f" font-size="11" text-anchor="start">Afternoon 12–18</text>
-<text x="840" y="179" fill="#57606a" font-size="11" text-anchor="end">635 · 61.9%</text>
+<text x="840" y="179" fill="#57606a" font-size="11" text-anchor="end">635 · 61.7%</text>
 <rect x="468" y="188" width="372" height="7" rx="3.5" fill="#d0d7de"/>
-<rect x="468" y="188" width="230.23" height="7" rx="3.5" fill="#1a7f37"/>
+<rect x="468" y="188" width="229.34" height="7" rx="3.5" fill="#1a7f37"/>
 <text x="468" y="225" fill="#24292f" font-size="11" text-anchor="start">Evening 18–24</text>
-<text x="840" y="225" fill="#57606a" font-size="11" text-anchor="end">96 · 9.4%</text>
+<text x="840" y="225" fill="#57606a" font-size="11" text-anchor="end">96 · 9.3%</text>
 <rect x="468" y="234" width="372" height="7" rx="3.5" fill="#d0d7de"/>
-<rect x="468" y="234" width="34.81" height="7" rx="3.5" fill="#1a7f37"/>
+<rect x="468" y="234" width="34.67" height="7" rx="3.5" fill="#1a7f37"/>
 <text x="468" y="271" fill="#24292f" font-size="11" text-anchor="start">Night 00–06</text>
 <text x="840" y="271" fill="#57606a" font-size="11" text-anchor="end">4 · 0.4%</text>
 <rect x="468" y="280" width="372" height="7" rx="3.5" fill="#d0d7de"/>
-<rect x="468" y="280" width="1.45" height="7" rx="3.5" fill="#1a7f37"/>
+<rect x="468" y="280" width="1.44" height="7" rx="3.5" fill="#1a7f37"/>
 <text x="468" y="315" fill="#57606a" font-size="11" text-anchor="start">Most commits on Thursday</text>
 <path d="M28 339H852" stroke="#d0d7de"/>
 <text x="28" y="371" fill="#9a4800" font-size="14" text-anchor="start">Languages across active repositories</text>
 <text x="28" y="393" fill="#57606a" font-size="11" text-anchor="start">Current code size (bytes) · GitHub language detection</text>
 <text x="28" y="426" fill="#24292f" font-size="11" text-anchor="start">Python</text>
 <rect x="220" y="418" width="425" height="7" rx="3.5" fill="#d0d7de"/>
-<rect x="220" y="418" width="264.00" height="7" rx="3.5" fill="#0969da"/>
+<rect x="220" y="418" width="263.92" height="7" rx="3.5" fill="#0969da"/>
 <text x="840" y="426" fill="#57606a" font-size="11" text-anchor="end">62.1%</text>
 <text x="28" y="455" fill="#24292f" font-size="11" text-anchor="start">TypeScript</text>
 <rect x="220" y="447" width="425" height="7" rx="3.5" fill="#d0d7de"/>
-<rect x="220" y="447" width="125.89" height="7" rx="3.5" fill="#0969da"/>
+<rect x="220" y="447" width="126.01" height="7" rx="3.5" fill="#0969da"/>
 <text x="840" y="455" fill="#57606a" font-size="11" text-anchor="end">29.6%</text>
 <text x="28" y="484" fill="#24292f" font-size="11" text-anchor="start">Jupyter Notebook</text>
 <rect x="220" y="476" width="425" height="7" rx="3.5" fill="#d0d7de"/>
-<rect x="220" y="476" width="11.07" height="7" rx="3.5" fill="#0969da"/>
+<rect x="220" y="476" width="11.04" height="7" rx="3.5" fill="#0969da"/>
 <text x="840" y="484" fill="#57606a" font-size="11" text-anchor="end">2.6%</text>
 <text x="28" y="513" fill="#24292f" font-size="11" text-anchor="start">PLpgSQL</text>
 <rect x="220" y="505" width="425" height="7" rx="3.5" fill="#d0d7de"/>
-<rect x="220" y="505" width="9.17" height="7" rx="3.5" fill="#0969da"/>
+<rect x="220" y="505" width="9.14" height="7" rx="3.5" fill="#0969da"/>
 <text x="840" y="513" fill="#57606a" font-size="11" text-anchor="end">2.2%</text>
 <text x="28" y="542" fill="#24292f" font-size="11" text-anchor="start">Other languages</text>
 <rect x="220" y="534" width="425" height="7" rx="3.5" fill="#d0d7de"/>
-<rect x="220" y="534" width="14.87" height="7" rx="3.5" fill="#0969da"/>
+<rect x="220" y="534" width="14.89" height="7" rx="3.5" fill="#0969da"/>
 <text x="840" y="542" fill="#57606a" font-size="11" text-anchor="end">3.5%</text>
 <text x="28" y="583" fill="#57606a" font-size="10" text-anchor="start">Default branches · non-merge commits · unique commit hashes</text>
-<text x="840" y="583" fill="#57606a" font-size="10" text-anchor="end">Updated 2026-12-04</text>
+<text x="840" y="583" fill="#57606a" font-size="10" text-anchor="end">Updated 2026-12-05</text>
 </g></g></svg>
