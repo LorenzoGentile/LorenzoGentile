@@ -73,24 +73,24 @@
 <text x="28" y="393" fill="#8b949e" font-size="11" text-anchor="start">Current code size (bytes) · GitHub language detection</text>
 <text x="28" y="426" fill="#c9d1d9" font-size="11" text-anchor="start">Python</text>
 <rect x="220" y="418" width="425" height="7" rx="3.5" fill="#30363d"/>
-<rect x="220" y="418" width="255.68" height="7" rx="3.5" fill="#58a6ff"/>
-<text x="840" y="426" fill="#8b949e" font-size="11" text-anchor="end">60.2%</text>
+<rect x="220" y="418" width="254.97" height="7" rx="3.5" fill="#58a6ff"/>
+<text x="840" y="426" fill="#8b949e" font-size="11" text-anchor="end">60.0%</text>
 <text x="28" y="455" fill="#c9d1d9" font-size="11" text-anchor="start">TypeScript</text>
 <rect x="220" y="447" width="425" height="7" rx="3.5" fill="#30363d"/>
-<rect x="220" y="447" width="136.74" height="7" rx="3.5" fill="#58a6ff"/>
-<text x="840" y="455" fill="#8b949e" font-size="11" text-anchor="end">32.2%</text>
+<rect x="220" y="447" width="137.56" height="7" rx="3.5" fill="#58a6ff"/>
+<text x="840" y="455" fill="#8b949e" font-size="11" text-anchor="end">32.4%</text>
 <text x="28" y="484" fill="#c9d1d9" font-size="11" text-anchor="start">Jupyter Notebook</text>
 <rect x="220" y="476" width="425" height="7" rx="3.5" fill="#30363d"/>
-<rect x="220" y="476" width="10.17" height="7" rx="3.5" fill="#58a6ff"/>
+<rect x="220" y="476" width="10.14" height="7" rx="3.5" fill="#58a6ff"/>
 <text x="840" y="484" fill="#8b949e" font-size="11" text-anchor="end">2.4%</text>
 <text x="28" y="513" fill="#c9d1d9" font-size="11" text-anchor="start">PLpgSQL</text>
 <rect x="220" y="505" width="425" height="7" rx="3.5" fill="#30363d"/>
-<rect x="220" y="505" width="8.42" height="7" rx="3.5" fill="#58a6ff"/>
+<rect x="220" y="505" width="8.39" height="7" rx="3.5" fill="#58a6ff"/>
 <text x="840" y="513" fill="#8b949e" font-size="11" text-anchor="end">2.0%</text>
 <text x="28" y="542" fill="#c9d1d9" font-size="11" text-anchor="start">Other languages</text>
 <rect x="220" y="534" width="425" height="7" rx="3.5" fill="#30363d"/>
-<rect x="220" y="534" width="13.98" height="7" rx="3.5" fill="#58a6ff"/>
+<rect x="220" y="534" width="13.94" height="7" rx="3.5" fill="#58a6ff"/>
 <text x="840" y="542" fill="#8b949e" font-size="11" text-anchor="end">3.3%</text>
 <text x="28" y="583" fill="#8b949e" font-size="10" text-anchor="start">Default branches · non-merge commits · unique commit hashes</text>
-<text x="840" y="583" fill="#8b949e" font-size="10" text-anchor="end">Updated 2026-12-20</text>
+<text x="840" y="583" fill="#8b949e" font-size="10" text-anchor="end">Updated 2026-12-21</text>
 </g></g></svg>
